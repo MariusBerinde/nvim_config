@@ -13,9 +13,10 @@
                     ['<CR>'] = cmp.mapping.confirm({ select = true }),
                 },
                 sources = cmp.config.sources({
-                    { name = 'nvim_lsp' },
-                    { name = 'buffer' },
-                    { name = 'path' },
+		 { name = 'nvim_lsp' },
+		 { name = 'buffer' },
+		 { name = 'path' },
+		 { name = "luasnip" },
                 })
             })
 return cmp

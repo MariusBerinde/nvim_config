@@ -3,7 +3,7 @@ local o = vim.o
 local opt = vim.opt
 
 vim.scriptencoding = "utf-8"
-o.scrolloff = 8
+o.scrolloff = 2 -- originale 8
 vim.opt.path:append '**'
 -- Better editor UI
 o.number = true
@@ -23,7 +23,8 @@ o.shellxquote = ''
 o.shellquote = ''
 o.shellredir = '2>&1 | Out-File -Encoding UTF8 %s'
 o.shellpipe = '2>&1 | Out-File -Encoding UTF8 %s'
-
+opt.spell = true 
+opt.spelllang = {"en","it"}
 vim.wo.foldmethod='expr'
 vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()' 
 --opt.foldmethod = "syntax"
