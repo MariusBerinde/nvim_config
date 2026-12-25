@@ -34,6 +34,10 @@ o.swapfile = false
 o.termguicolors = true
 --per copiare sulla clipboard
 o.clipboard = "unnamedplus"
+opt.expandtab = true
+opt.shiftwidth = 4
+opt.tabstop = 4
+opt.softtabstop = 4
 -- setup colorscheme
 --vim.cmd("colorscheme tokyonight")
 --vim.cmd[[colorscheme tokyonight]]

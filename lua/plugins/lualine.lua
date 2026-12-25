@@ -1,3 +1,4 @@
+--old config
 require('lualine').setup{
 
 	options = {

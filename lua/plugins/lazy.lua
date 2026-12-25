@@ -15,8 +15,8 @@ require('lazy').setup({
 
 -- init.lua:
     {
-    'nvim-telescope/telescope.nvim', tag = '0.1.6',
--- or                              , branch = '0.1.x',
+    'nvim-telescope/telescope.nvim', version = '*',
+-- or                              
       dependencies = { 'nvim-lua/plenary.nvim' }
     },
     {
@@ -25,6 +25,7 @@ require('lazy').setup({
   priority = 1000,
   opts = {style="night"},
 },
+{ "catppuccin/nvim", name = "catppuccin", priority = 1000 },
 -- per la barra in basso
 {
     'nvim-lualine/lualine.nvim',
@@ -33,6 +34,13 @@ require('lazy').setup({
 -- per avere il linter di nusmv
 {
  'wannesm/wmnusmv.vim'
+},
+
+-- per luarocks 
+{
+  "vhyrro/luarocks.nvim",
+  priority = 1000, -- Very high priority is required, luarocks.nvim should run as the first plugin in your config.
+  config = true,
 },
 
  -- lazy.nvim
@@ -151,11 +159,24 @@ require('lazy').setup({
 			})
 		end,
 	},
+    -- Debugger
+    {
+        "mfussenegger/nvim-dap",
+        dependencies = {
+            "rcarriga/nvim-dap-ui",
+            "nvim-neotest/nvim-nio",
+            "jay-babu/mason-nvim-dap.nvim",
+        },
+        config = function()
+            require("plugins.debugging").setup()
+        end,
+    },
 })
 
 require("plugins.tokyonight")
 require("plugins.telescope")
 require("plugins.lualine")
+--require("plugins.debugging")
 --require("plugins.treesitter")
 --require("plugins.lsp")
 --require("plugins.cmp")

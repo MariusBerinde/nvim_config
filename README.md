@@ -1,7 +1,4 @@
-# descrizione configurazione
-- inserito mason per la gestione dei suggerimenti;
-- diminuito lo scrolloff a 2;
-- installato lo spellechecker per italiano e inglese;
-- create shorcuts per quickfix;
+# nvim_config
+risolti problemi di telescope di dicembre dopo l'aggiornamento di telescope
+## ultimo aggiornamento : 25/12/2026
 
-ultimo aggionamento : 25/02/2026
